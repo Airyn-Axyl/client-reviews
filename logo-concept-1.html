@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Logo Concept 1: DrK Koncierge</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700;800&family=Outfit:wght@200;300;400;500;600;700;800;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #f0f0f0; font-family: 'Plus Jakarta Sans', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 40px; }
+  .board { background: white; width: 800px; padding: 60px; border-radius: 4px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+  .concept-label { text-transform: uppercase; letter-spacing: 4px; font-size: 10px; color: #999; text-align: center; margin-bottom: 30px; }
+
+  /* Main logo */
+  .logo-main { text-align: center; margin-bottom: 20px; }
+  .logo-main .drk { font-family: 'Outfit', sans-serif; font-size: 96px; font-weight: 900; color: #1a1a1a; letter-spacing: -4px; line-height: 1; }
+  .logo-main .drk .k-letter { color: #b87333; }
+  .logo-main .koncierge { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; font-weight: 300; letter-spacing: 12px; text-transform: uppercase; color: #888; margin-top: -5px; }
+  .logo-main .koncierge .k-accent { color: #b87333; font-weight: 500; }
+
+  .tagline { text-align: center; font-size: 11px; font-weight: 300; color: #bbb; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 40px; }
+
+  /* Dark version */
+  .dark-bar { background: #1a1a1a; padding: 35px 50px; border-radius: 3px; text-align: center; margin-bottom: 40px; }
+  .dark-bar .drk { font-family: 'Outfit', sans-serif; font-size: 52px; font-weight: 900; color: white; letter-spacing: -2px; line-height: 1; display: inline; }
+  .dark-bar .drk .k-letter { color: #b87333; }
+  .dark-bar .separator { display: inline; color: #444; font-size: 52px; font-weight: 200; margin: 0 15px; }
+  .dark-bar .koncierge-inline { display: inline; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; font-weight: 300; letter-spacing: 6px; text-transform: uppercase; color: rgba(255,255,255,0.5); vertical-align: middle; }
+  .dark-bar .koncierge-inline .k-accent { color: #b87333; font-weight: 400; }
+
+  /* Icon mark */
+  .icon-row { display: flex; justify-content: center; gap: 50px; align-items: center; margin-bottom: 40px; }
+  .icon-mark { width: 90px; height: 90px; background: #1a1a1a; border-radius: 16px; display: flex; align-items: center; justify-content: center; }
+  .icon-mark span { font-family: 'Outfit', sans-serif; font-size: 48px; font-weight: 900; color: white; letter-spacing: -2px; }
+  .icon-mark span .k-letter { color: #b87333; }
+  .icon-mark-outline { width: 90px; height: 90px; border: 2px solid #1a1a1a; border-radius: 16px; display: flex; align-items: center; justify-content: center; }
+  .icon-mark-outline span { font-family: 'Outfit', sans-serif; font-size: 48px; font-weight: 900; color: #1a1a1a; letter-spacing: -2px; }
+  .icon-mark-outline span .k-letter { color: #b87333; }
+  .icon-mark-circle { width: 90px; height: 90px; background: #b87333; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .icon-mark-circle span { font-family: 'Outfit', sans-serif; font-size: 48px; font-weight: 900; color: white; letter-spacing: -2px; }
+
+  .use-label { text-align: center; font-size: 9px; text-transform: uppercase; letter-spacing: 2px; color: #ccc; margin-top: 8px; }
+
+  .name-full { text-align: center; font-size: 13px; color: #999; margin-top: 30px; font-weight: 300; }
+  .name-full strong { color: #555; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="concept-label">Logo Concept 1</div>
+
+  <div class="logo-main">
+    <div class="drk">Dr<span class="k-letter">K</span></div>
+    <div class="koncierge"><span class="k-accent">K</span>oncierge Medicine</div>
+  </div>
+  <div class="tagline">Dr. Kyla Martin, DO</div>
+
+  <div class="dark-bar">
+    <span class="drk">Dr<span class="k-letter">K</span></span>
+    <span class="separator">|</span>
+    <span class="koncierge-inline"><span class="k-accent">K</span>oncierge</span>
+  </div>
+
+  <div class="icon-row">
+    <div>
+      <div class="icon-mark"><span>Dr<span class="k-letter">K</span></span></div>
+      <div class="use-label">App Icon</div>
+    </div>
+    <div>
+      <div class="icon-mark-outline"><span>Dr<span class="k-letter">K</span></span></div>
+      <div class="use-label">Print</div>
+    </div>
+    <div>
+      <div class="icon-mark-circle"><span>DrK</span></div>
+      <div class="use-label">Social</div>
+    </div>
+  </div>
+
+  <div class="name-full"><strong>Dr. Kyla Martin, DO</strong> — Koncierge Integrative Medicine — Harker Heights, TX</div>
+</div>
+</body>
+</html>

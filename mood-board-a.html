@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direction A: The Steward's Shield</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #f8f8f6; font-family: 'Inter', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 40px; }
+  .board { background: white; width: 800px; padding: 60px; border-radius: 4px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+  .label { text-transform: uppercase; letter-spacing: 4px; font-size: 11px; color: #999; text-align: center; margin-bottom: 8px; font-weight: 500; }
+  .direction-title { font-family: 'Cormorant Garamond', serif; font-size: 28px; text-align: center; color: #1a6b6a; margin-bottom: 6px; font-weight: 600; }
+  .direction-sub { text-align: center; font-size: 13px; color: #888; margin-bottom: 50px; font-weight: 300; }
+  .logo-area { display: flex; justify-content: center; align-items: center; margin-bottom: 50px; }
+  .shield { position: relative; width: 180px; height: 210px; }
+  .shield svg { width: 100%; height: 100%; }
+  .logo-text { margin-left: 30px; }
+  .logo-text .name { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 700; color: #1a6b6a; line-height: 1.1; }
+  .logo-text .tagline { font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 300; letter-spacing: 3px; text-transform: uppercase; color: #c9a84c; margin-top: 6px; }
+  .divider { width: 60px; height: 1px; background: #e0e0e0; margin: 0 auto 40px; }
+  .section-label { text-transform: uppercase; letter-spacing: 3px; font-size: 10px; color: #bbb; text-align: center; margin-bottom: 20px; }
+  .colors { display: flex; justify-content: center; gap: 24px; margin-bottom: 40px; }
+  .color-chip { text-align: center; }
+  .color-circle { width: 70px; height: 70px; border-radius: 50%; margin-bottom: 10px; border: 1px solid rgba(0,0,0,0.05); }
+  .color-name { font-size: 11px; color: #888; font-weight: 400; }
+  .color-hex { font-size: 10px; color: #bbb; margin-top: 2px; }
+  .fonts { display: flex; justify-content: center; gap: 60px; margin-bottom: 30px; }
+  .font-sample { text-align: center; }
+  .font-sample .preview { font-size: 28px; margin-bottom: 6px; color: #333; }
+  .font-sample .meta { font-size: 10px; color: #bbb; text-transform: uppercase; letter-spacing: 2px; }
+  .serif-preview { font-family: 'Cormorant Garamond', serif; font-weight: 600; }
+  .sans-preview { font-family: 'Inter', sans-serif; font-weight: 300; }
+  .mood-words { display: flex; justify-content: center; gap: 30px; margin-top: 30px; }
+  .mood-word { font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: #c9a84c; font-weight: 400; }
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="label">Logo Direction</div>
+  <div class="direction-title">The Steward's Shield</div>
+  <div class="direction-sub">Premium, timeless, established trust</div>
+
+  <div class="logo-area">
+    <div class="shield">
+      <svg viewBox="0 0 180 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Shield shape -->
+        <path d="M90 10 L170 50 L170 120 C170 160 140 190 90 205 C40 190 10 160 10 120 L10 50 Z" fill="#1a6b6a" opacity="0.08" stroke="#1a6b6a" stroke-width="2"/>
+        <path d="M90 25 L155 58 L155 118 C155 152 130 178 90 191 C50 178 25 152 25 118 L25 58 Z" fill="none" stroke="#c9a84c" stroke-width="1" opacity="0.6"/>
+        <!-- Leaf/vine element -->
+        <path d="M90 70 C90 70 70 90 70 110 C70 130 85 140 90 145 C95 140 110 130 110 110 C110 90 90 70 90 70Z" fill="#1a6b6a" opacity="0.15"/>
+        <path d="M90 80 L90 150" stroke="#1a6b6a" stroke-width="1.5" opacity="0.4"/>
+        <path d="M90 95 C80 88 72 92 70 100" stroke="#1a6b6a" stroke-width="1.5" fill="none" opacity="0.4"/>
+        <path d="M90 110 C100 103 108 107 110 115" stroke="#1a6b6a" stroke-width="1.5" fill="none" opacity="0.4"/>
+        <path d="M90 125 C80 118 72 122 70 130" stroke="#1a6b6a" stroke-width="1.5" fill="none" opacity="0.4"/>
+        <!-- Cross subtle at top -->
+        <path d="M90 40 L90 60 M82 50 L98 50" stroke="#c9a84c" stroke-width="1.5" opacity="0.5"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <div class="name">Good Steward</div>
+      <div class="name" style="color: #c9a84c;">Health</div>
+      <div class="tagline">Concierge Medicine</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-label">Color Palette</div>
+  <div class="colors">
+    <div class="color-chip">
+      <div class="color-circle" style="background: #1a6b6a;"></div>
+      <div class="color-name">Deep Teal</div>
+      <div class="color-hex">#1a6b6a</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #c9a84c;"></div>
+      <div class="color-name">Warm Gold</div>
+      <div class="color-hex">#c9a84c</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #ffffff; border: 1px solid #e0e0e0 !important;"></div>
+      <div class="color-name">White</div>
+      <div class="color-hex">#ffffff</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #2c2c2c;"></div>
+      <div class="color-name">Charcoal</div>
+      <div class="color-hex">#2c2c2c</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-label">Typography</div>
+  <div class="fonts">
+    <div class="font-sample">
+      <div class="preview serif-preview">Cormorant Garamond</div>
+      <div class="meta">Headlines &amp; Logo</div>
+    </div>
+    <div class="font-sample">
+      <div class="preview sans-preview">Inter Light</div>
+      <div class="meta">Body &amp; Supporting</div>
+    </div>
+  </div>
+
+  <div class="mood-words">
+    <span class="mood-word">Trusted</span>
+    <span class="mood-word">Premium</span>
+    <span class="mood-word">Timeless</span>
+    <span class="mood-word">Established</span>
+  </div>
+</div>
+</body>
+</html>

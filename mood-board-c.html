@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direction C: Modern Wordmark</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #f0f0f0; font-family: 'Plus Jakarta Sans', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 40px; }
+  .board { background: white; width: 800px; padding: 60px; border-radius: 4px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+  .label { text-transform: uppercase; letter-spacing: 4px; font-size: 11px; color: #999; text-align: center; margin-bottom: 8px; font-weight: 500; }
+  .direction-title { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; text-align: center; color: #1e2a3a; margin-bottom: 6px; font-weight: 600; }
+  .direction-sub { text-align: center; font-size: 13px; color: #888; margin-bottom: 50px; font-weight: 300; }
+  .logo-area { display: flex; flex-direction: column; align-items: center; margin-bottom: 50px; }
+  .wordmark { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 48px; font-weight: 600; color: #1e2a3a; letter-spacing: -1px; line-height: 1.1; text-align: center; }
+  .wordmark .g-accent { color: #b87333; font-weight: 700; }
+  .wordmark-sub { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; font-weight: 200; letter-spacing: 8px; text-transform: uppercase; color: #b87333; margin-top: 10px; text-align: center; }
+  .alt-lockup { margin-top: 30px; padding: 30px 40px; background: #1e2a3a; border-radius: 3px; display: inline-block; text-align: center; }
+  .alt-lockup .wordmark { color: white; font-size: 32px; }
+  .alt-lockup .wordmark .g-accent { color: #b87333; }
+  .alt-lockup .wordmark-sub { color: rgba(255,255,255,0.5); font-size: 11px; letter-spacing: 6px; margin-top: 6px; }
+  .divider { width: 60px; height: 1px; background: #e0e0e0; margin: 0 auto 40px; }
+  .section-label { text-transform: uppercase; letter-spacing: 3px; font-size: 10px; color: #bbb; text-align: center; margin-bottom: 20px; }
+  .colors { display: flex; justify-content: center; gap: 24px; margin-bottom: 40px; }
+  .color-chip { text-align: center; }
+  .color-circle { width: 70px; height: 70px; border-radius: 50%; margin-bottom: 10px; border: 1px solid rgba(0,0,0,0.05); }
+  .color-name { font-size: 11px; color: #888; font-weight: 400; }
+  .color-hex { font-size: 10px; color: #bbb; margin-top: 2px; }
+  .fonts { display: flex; justify-content: center; gap: 60px; margin-bottom: 30px; }
+  .font-sample { text-align: center; }
+  .font-sample .preview { font-size: 28px; margin-bottom: 6px; color: #1e2a3a; }
+  .font-sample .meta { font-size: 10px; color: #bbb; text-transform: uppercase; letter-spacing: 2px; }
+  .weight-600 { font-weight: 600; }
+  .weight-200 { font-weight: 200; }
+  .mood-words { display: flex; justify-content: center; gap: 30px; margin-top: 30px; }
+  .mood-word { font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: #b87333; font-weight: 400; }
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="label">Logo Direction</div>
+  <div class="direction-title">Modern Wordmark</div>
+  <div class="direction-sub">Clean, contemporary, premium medicine</div>
+
+  <div class="logo-area">
+    <div class="wordmark"><span class="g-accent">G</span>ood Steward Health</div>
+    <div class="wordmark-sub">Concierge Medicine</div>
+    <div class="alt-lockup">
+      <div class="wordmark"><span class="g-accent">G</span>ood Steward Health</div>
+      <div class="wordmark-sub">Concierge Medicine</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-label">Color Palette</div>
+  <div class="colors">
+    <div class="color-chip">
+      <div class="color-circle" style="background: #1e2a3a;"></div>
+      <div class="color-name">Navy</div>
+      <div class="color-hex">#1e2a3a</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #333333;"></div>
+      <div class="color-name">Charcoal</div>
+      <div class="color-hex">#333333</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #b87333;"></div>
+      <div class="color-name">Warm Copper</div>
+      <div class="color-hex">#b87333</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #ffffff; border: 1px solid #e0e0e0 !important;"></div>
+      <div class="color-name">White</div>
+      <div class="color-hex">#ffffff</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-label">Typography</div>
+  <div class="fonts">
+    <div class="font-sample">
+      <div class="preview weight-600">Jakarta Sans Semi</div>
+      <div class="meta">Headlines &amp; Logo</div>
+    </div>
+    <div class="font-sample">
+      <div class="preview weight-200">Jakarta Sans Light</div>
+      <div class="meta">Body &amp; Supporting</div>
+    </div>
+  </div>
+
+  <div class="mood-words">
+    <span class="mood-word">Premium</span>
+    <span class="mood-word">Sophisticated</span>
+    <span class="mood-word">Modern</span>
+    <span class="mood-word">Clean</span>
+  </div>
+</div>
+</body>
+</html>

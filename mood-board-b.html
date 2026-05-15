@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Direction B: Rooted & Growing</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700&family=DM+Sans:wght@300;400;500&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #f5f2ed; font-family: 'DM Sans', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 40px; }
+  .board { background: white; width: 800px; padding: 60px; border-radius: 4px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+  .label { text-transform: uppercase; letter-spacing: 4px; font-size: 11px; color: #999; text-align: center; margin-bottom: 8px; font-weight: 500; }
+  .direction-title { font-family: 'Nunito', sans-serif; font-size: 28px; text-align: center; color: #5a7d5e; margin-bottom: 6px; font-weight: 700; }
+  .direction-sub { text-align: center; font-size: 13px; color: #888; margin-bottom: 50px; font-weight: 300; }
+  .logo-area { display: flex; justify-content: center; align-items: center; margin-bottom: 50px; }
+  .tree-mark { width: 160px; height: 180px; }
+  .logo-text { margin-left: 30px; }
+  .logo-text .name { font-family: 'Nunito', sans-serif; font-size: 34px; font-weight: 700; color: #3a3a3a; line-height: 1.15; }
+  .logo-text .name .accent { color: #7a9e7e; }
+  .logo-text .tagline { font-family: 'DM Sans', sans-serif; font-size: 13px; font-weight: 300; letter-spacing: 2px; text-transform: uppercase; color: #b8a88a; margin-top: 8px; }
+  .divider { width: 60px; height: 1px; background: #e0ddd6; margin: 0 auto 40px; }
+  .section-label { text-transform: uppercase; letter-spacing: 3px; font-size: 10px; color: #bbb; text-align: center; margin-bottom: 20px; }
+  .colors { display: flex; justify-content: center; gap: 24px; margin-bottom: 40px; }
+  .color-chip { text-align: center; }
+  .color-circle { width: 70px; height: 70px; border-radius: 50%; margin-bottom: 10px; border: 1px solid rgba(0,0,0,0.05); }
+  .color-name { font-size: 11px; color: #888; font-weight: 400; }
+  .color-hex { font-size: 10px; color: #bbb; margin-top: 2px; }
+  .fonts { display: flex; justify-content: center; gap: 60px; margin-bottom: 30px; }
+  .font-sample { text-align: center; }
+  .font-sample .preview { font-size: 28px; margin-bottom: 6px; color: #3a3a3a; }
+  .font-sample .meta { font-size: 10px; color: #bbb; text-transform: uppercase; letter-spacing: 2px; }
+  .nunito-preview { font-family: 'Nunito', sans-serif; font-weight: 600; }
+  .dm-preview { font-family: 'DM Sans', sans-serif; font-weight: 300; }
+  .mood-words { display: flex; justify-content: center; gap: 30px; margin-top: 30px; }
+  .mood-word { font-size: 11px; text-transform: uppercase; letter-spacing: 3px; color: #7a9e7e; font-weight: 400; }
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="label">Logo Direction</div>
+  <div class="direction-title">Rooted & Growing</div>
+  <div class="direction-sub">Organic, warm, whole-person wellness</div>
+
+  <div class="logo-area">
+    <div class="tree-mark">
+      <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Tree trunk -->
+        <path d="M80 180 L80 95" stroke="#8b7355" stroke-width="3" opacity="0.6"/>
+        <!-- Roots -->
+        <path d="M80 180 C60 175 45 170 35 175" stroke="#8b7355" stroke-width="2" opacity="0.4" fill="none"/>
+        <path d="M80 180 C100 175 115 170 125 175" stroke="#8b7355" stroke-width="2" opacity="0.4" fill="none"/>
+        <path d="M80 178 C70 177 55 180 48 178" stroke="#8b7355" stroke-width="1.5" opacity="0.3" fill="none"/>
+        <path d="M80 178 C90 177 105 180 112 178" stroke="#8b7355" stroke-width="1.5" opacity="0.3" fill="none"/>
+        <!-- Tree canopy - organic circles -->
+        <circle cx="80" cy="55" r="35" fill="#7a9e7e" opacity="0.15"/>
+        <circle cx="55" cy="70" r="28" fill="#7a9e7e" opacity="0.12"/>
+        <circle cx="105" cy="70" r="28" fill="#7a9e7e" opacity="0.12"/>
+        <circle cx="65" cy="45" r="25" fill="#7a9e7e" opacity="0.18"/>
+        <circle cx="95" cy="45" r="25" fill="#7a9e7e" opacity="0.18"/>
+        <circle cx="80" cy="30" r="22" fill="#7a9e7e" opacity="0.2"/>
+        <!-- Leaves -->
+        <path d="M60 60 C55 50 60 40 70 45 C65 50 63 58 60 60Z" fill="#7a9e7e" opacity="0.5"/>
+        <path d="M100 60 C105 50 100 40 90 45 C95 50 97 58 100 60Z" fill="#7a9e7e" opacity="0.5"/>
+        <path d="M80 35 C75 25 80 15 90 20 C85 25 83 33 80 35Z" fill="#5a7d5e" opacity="0.5"/>
+        <path d="M50 75 C45 68 48 58 55 62 C52 67 50 73 50 75Z" fill="#7a9e7e" opacity="0.4"/>
+        <path d="M110 75 C115 68 112 58 105 62 C108 67 110 73 110 75Z" fill="#7a9e7e" opacity="0.4"/>
+        <path d="M70 28 C68 20 72 12 78 18 C74 22 72 26 70 28Z" fill="#7a9e7e" opacity="0.45"/>
+        <path d="M92 32 C96 24 93 16 87 21 C90 25 91 30 92 32Z" fill="#5a7d5e" opacity="0.45"/>
+        <!-- Subtle cross in the trunk -->
+        <path d="M76 115 L84 115" stroke="#8b7355" stroke-width="1" opacity="0.3"/>
+      </svg>
+    </div>
+    <div class="logo-text">
+      <div class="name"><span class="accent">Good Steward</span></div>
+      <div class="name">Health</div>
+      <div class="tagline">Root-Cause Medicine</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-label">Color Palette</div>
+  <div class="colors">
+    <div class="color-chip">
+      <div class="color-circle" style="background: #7a9e7e;"></div>
+      <div class="color-name">Sage Green</div>
+      <div class="color-hex">#7a9e7e</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #d4c5a9;"></div>
+      <div class="color-name">Warm Tan</div>
+      <div class="color-hex">#d4c5a9</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #3a3a3a;"></div>
+      <div class="color-name">Charcoal</div>
+      <div class="color-hex">#3a3a3a</div>
+    </div>
+    <div class="color-chip">
+      <div class="color-circle" style="background: #f5f2ed;"></div>
+      <div class="color-name">Warm White</div>
+      <div class="color-hex">#f5f2ed</div>
+    </div>
+  </div>
+
+  <div class="divider"></div>
+  <div class="section-label">Typography</div>
+  <div class="fonts">
+    <div class="font-sample">
+      <div class="preview nunito-preview">Nunito</div>
+      <div class="meta">Headlines &amp; Logo</div>
+    </div>
+    <div class="font-sample">
+      <div class="preview dm-preview">DM Sans Light</div>
+      <div class="meta">Body &amp; Supporting</div>
+    </div>
+  </div>
+
+  <div class="mood-words">
+    <span class="mood-word">Natural</span>
+    <span class="mood-word">Warm</span>
+    <span class="mood-word">Inviting</span>
+    <span class="mood-word">Human</span>
+  </div>
+</div>
+</body>
+</html>

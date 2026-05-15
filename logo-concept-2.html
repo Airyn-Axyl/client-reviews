@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Logo Concept 2: MDKoncierge</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@200;300;400;500;600&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #f0f0f0; font-family: 'Inter', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 40px; }
+  .board { background: white; width: 800px; padding: 60px; border-radius: 4px; box-shadow: 0 2px 20px rgba(0,0,0,0.06); }
+  .concept-label { text-transform: uppercase; letter-spacing: 4px; font-size: 10px; color: #999; text-align: center; margin-bottom: 30px; }
+
+  .logo-main { text-align: center; margin-bottom: 15px; }
+  .logo-main .md { font-family: 'Space Grotesk', sans-serif; font-size: 80px; font-weight: 700; color: #1a6b6a; letter-spacing: -2px; line-height: 1; display: inline; }
+  .logo-main .koncierge-part { font-family: 'Space Grotesk', sans-serif; font-size: 80px; font-weight: 300; color: #1a1a1a; letter-spacing: -2px; line-height: 1; display: inline; }
+  .logo-sub { text-align: center; font-size: 13px; font-weight: 300; letter-spacing: 6px; text-transform: uppercase; color: #aaa; margin-bottom: 5px; }
+  .tagline { text-align: center; font-size: 11px; font-weight: 300; color: #ccc; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 40px; }
+
+  /* Stacked version */
+  .stacked { text-align: center; margin-bottom: 40px; padding: 40px; background: #f8f8f6; border-radius: 3px; }
+  .stacked .line1 { font-family: 'Space Grotesk', sans-serif; font-size: 54px; font-weight: 700; color: #1a6b6a; letter-spacing: -1px; line-height: 1; }
+  .stacked .line2 { font-family: 'Space Grotesk', sans-serif; font-size: 54px; font-weight: 300; color: #1a1a1a; letter-spacing: -1px; line-height: 1.1; }
+  .stacked .line3 { font-family: 'Inter', sans-serif; font-size: 12px; font-weight: 300; letter-spacing: 5px; text-transform: uppercase; color: #aaa; margin-top: 10px; }
+
+  /* Icon marks */
+  .icon-row { display: flex; justify-content: center; gap: 40px; align-items: center; margin-bottom: 40px; }
+  .icon-mark { width: 90px; height: 90px; background: #1a6b6a; border-radius: 12px; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+  .icon-mark .md-text { font-family: 'Space Grotesk', sans-serif; font-size: 36px; font-weight: 700; color: white; line-height: 1; }
+  .icon-mark .k-text { font-family: 'Space Grotesk', sans-serif; font-size: 18px; font-weight: 300; color: rgba(255,255,255,0.6); line-height: 1; margin-top: -2px; }
+
+  .icon-mark-2 { width: 90px; height: 90px; border: 2px solid #1a6b6a; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-direction: column; }
+  .icon-mark-2 .md-text { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: #1a6b6a; line-height: 1; }
+  .icon-mark-2 .k-text { font-family: 'Space Grotesk', sans-serif; font-size: 16px; font-weight: 300; color: #1a6b6a; line-height: 1; margin-top: -2px; opacity: 0.5; }
+
+  .icon-mark-3 { width: 90px; height: 90px; background: #1a1a1a; border-radius: 12px; display: flex; align-items: center; justify-content: center; }
+  .icon-mark-3 .combo { font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 700; color: white; letter-spacing: -1px; }
+  .icon-mark-3 .combo .teal { color: #1a6b6a; }
+
+  .use-label { text-align: center; font-size: 9px; text-transform: uppercase; letter-spacing: 2px; color: #ccc; margin-top: 8px; }
+  .name-full { text-align: center; font-size: 13px; color: #999; margin-top: 30px; font-weight: 300; }
+  .name-full strong { color: #555; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="concept-label">Logo Concept 2</div>
+
+  <div class="logo-main">
+    <span class="md">MD</span><span class="koncierge-part">koncierge</span>
+  </div>
+  <div class="logo-sub">Integrative Medicine</div>
+  <div class="tagline">Dr. Kyla Martin, DO</div>
+
+  <div class="stacked">
+    <div class="line1">MD</div>
+    <div class="line2">koncierge</div>
+    <div class="line3">Dr. Kyla Martin &bull; Integrative Medicine</div>
+  </div>
+
+  <div class="icon-row">
+    <div>
+      <div class="icon-mark">
+        <span class="md-text">MD</span>
+        <span class="k-text">konc</span>
+      </div>
+      <div class="use-label">App Icon</div>
+    </div>
+    <div>
+      <div class="icon-mark-2">
+        <span class="md-text">MD</span>
+        <span class="k-text">k</span>
+      </div>
+      <div class="use-label">Favicon</div>
+    </div>
+    <div>
+      <div class="icon-mark-3">
+        <span class="combo"><span class="teal">MD</span>k</span>
+      </div>
+      <div class="use-label">Social</div>
+    </div>
+  </div>
+
+  <div class="name-full"><strong>Dr. Kyla Martin, DO</strong> — MDkoncierge Integrative Medicine — Harker Heights, TX</div>
+</div>
+</body>
+</html>
